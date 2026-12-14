@@ -1,13 +1,3 @@
--- Visual V11: all-in-one LocalScript, UI shell only (no gameplay/admin/network functions).
--- Paste into StarterPlayer > StarterPlayerScripts as a LocalScript.
-local UILibrary = (function()
---[[
-	UILibrary v7
-	Intro:    animated splash / loading screen (Intro option, or UILibrary.Splash for your own loading)
-	Window:   drop shadow, pop-in animation, drag, minimize, close, toggle key, mobile toggle button, auto-scale
-	Elements: Section, Label, Paragraph, Button, Toggle, Slider, TextBox, Dropdown, Keybind, ColorPicker
-	Extras:   Dialog popups, notifications, tab icons, element descriptions, theme presets
-
 	Themes (call BEFORE UILibrary.new):
 		UILibrary.SetTheme("Dark" | "Ocean" | "Rose" | "Emerald" | "Light")
 ]]
