@@ -1,15 +1,3 @@
-	Themes (call BEFORE UILibrary.new):
-		UILibrary.SetTheme("Dark" | "Ocean" | "Rose" | "Emerald" | "Light")
-]]
-
-local TweenService = game:GetService("TweenService")
-local UserInputService = game:GetService("UserInputService")
-local Players = game:GetService("Players")
-local HttpService = game:GetService("HttpService")
-local TextService = game:GetService("TextService")
-local TeleportService = game:GetService("TeleportService")
-local ReplicatedStorage = game:GetService("ReplicatedStorage")
-
 local UILibrary = {}
 UILibrary.__index = UILibrary
 
